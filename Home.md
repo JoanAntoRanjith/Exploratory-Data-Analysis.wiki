@@ -1,10 +1,10 @@
-_**### Exploratory Data Analysis: The Future is Here!**_
+# _**Exploratory Data Analysis: The Future is Here!**_
 
 Exploratory Data Analysis (EDA) is an essential part of any data science project. It involves examining, cleaning, transforming, and visualizing data to uncover patterns, trends, and relationships that can inform decision-making and guide the development of more advanced models.
 
 Recent innovations in EDA have made it easier and more efficient to explore and understand large and complex datasets. Here, we will highlight some of these exciting advancements and show how they can be leveraged in Python.
 
-_**## Interactive Visualizations:**_
+## _**Interactive Visualizations:**_
 Interactive visualizations have become an increasingly important tool in EDA. They provide a more intuitive and engaging way to explore data, making it easier to identify patterns and anomalies.
 
 Here's a simple example using the Plotly library in Python to create an interactive scatter plot:
@@ -21,7 +21,7 @@ fig = px.scatter(df, x='column_1', y='column_2', color='column_3')
 # Show plot
 fig.show()
 
-_**Big Data Technologies:**_
+## _**Big Data Technologies:**_
 
 The explosion of data has made it increasingly important to be able to analyze vast amounts of data in real-time. Big data technologies, such as Spark and Hadoop, have made it possible to perform complex analyses on large datasets, and to do so in a fraction of the time it would have taken using traditional methods.
 
@@ -41,7 +41,7 @@ agg_df = df.groupBy('column_1').agg({'column_2': 'mean'})
 # Show result
 agg_df.show()
 
-**_Feature Engineering:_**
+## **_Feature Engineering:_**
 
 Feature engineering is the process of creating new features from existing data to improve the performance of a model. This can involve transforming, scaling, and aggregating existing features, as well as creating new features through feature extraction or interaction terms.
 
