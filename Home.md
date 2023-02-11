@@ -12,13 +12,13 @@ Here's a simple example using the Plotly library in Python to create an interact
 import plotly.express as px
 import pandas as pd
 
-# Load data
+Load data
 df = pd.read_csv('data.csv')
 
-# Create scatter plot
+Create scatter plot
 fig = px.scatter(df, x='column_1', y='column_2', color='column_3')
 
-# Show plot
+Show plot
 fig.show()
 
 ## _**Big Data Technologies:**_
@@ -29,16 +29,16 @@ Here's an example using the PySpark library in Python to perform a simple aggreg
 
 from pyspark.sql import SparkSession
 
-# Create Spark session
+Create Spark session
 spark = SparkSession.builder.appName("EDA").getOrCreate()
 
-# Load data
+Load data
 df = spark.read.csv('data.csv', header=True, inferSchema=True)
 
-# Aggregate data
+Aggregate data
 agg_df = df.groupBy('column_1').agg({'column_2': 'mean'})
 
-# Show result
+Show result
 agg_df.show()
 
 ## **_Feature Engineering:_**
@@ -51,13 +51,13 @@ import numpy as np
 import pandas as pd
 from sklearn.preprocessing import StandardScaler
 
-# Load data
+Load data
 df = pd.read_csv('data.csv')
 
-# Create feature matrix
+Create feature matrix
 X = df.drop('column_1', axis=1).values
 
-# Scale features
+Scale features
 scaler = StandardScaler()
 X_scaled = scaler.fit_transform(X)
 
